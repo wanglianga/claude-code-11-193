@@ -1,0 +1,9 @@
+services:
+  theatre-seat-desk:
+    build: .
+    image: theatre-seat-desk:1.0.0
+    container_name: theatre-seat-desk
+    ports:
+      - "8765:8765"
+    restart: unless-stopped
+    # 纯静态前端 + 浏览器 localStorage，无需数据库或其他服务
